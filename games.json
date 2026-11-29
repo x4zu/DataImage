@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T02:14:22.948Z",
+  "updatedAt": "2026-11-29T03:47:38.653Z",
   "games": [
     {
       "id": "release-anime-crusaders-x",
@@ -91,7 +91,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "cobra-feral-animal-survival.webp",
-      "sha": "668ef3f5afef7ef71fa1e6b54fa38b91c00519a7",
+      "sha": "ba3ff474f7020868895e89cc71be60d5aef1cff0",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
@@ -187,7 +187,7 @@
       "version": "0.0.0.4",
       "pricing": "Premium",
       "file": "the-forge-x.webp",
-      "sha": "e1baf140893caa5c6222fa2f0c61f6d314d90aac",
+      "sha": "3c80b785ee65d79b2efca8f89ed3e86a77d851db",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
