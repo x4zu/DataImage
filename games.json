@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-26T17:29:20.735Z",
+  "updatedAt": "2026-11-29T02:09:25.384Z",
   "games": [
     {
       "id": "release-anime-crusaders-x",
@@ -168,7 +168,7 @@
       "placeId": 16732694052,
       "universeId": 5750914919,
       "creatorId": 7381705,
-      "version": "0.0.0.0",
+      "version": "0.0.0.1",
       "pricing": "Premium",
       "file": "fisch-companion-hats.webp",
       "sha": "febc318f5150a2aa1c7ede75e5cbac1190a1466d",
@@ -176,7 +176,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-11-15T11:08:34.000Z"
+      "updated": "2026-11-29T02:06:45.000Z"
     },
     {
       "id": "the-forge-x",
@@ -692,7 +692,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-11-26T17:29:20.735Z",
+    "syncedAt": "2026-11-29T02:09:25.384Z",
     "scripts": [
       {
         "name": "Heavyweight Fishing Premium",
@@ -744,9 +744,9 @@
       },
       {
         "name": "Fisch Premium",
-        "version": "0.0.0.0",
+        "version": "0.0.0.1",
         "project": "NKOPI",
-        "updated": "2026-11-15T11:08:34.000Z"
+        "updated": "2026-11-29T02:06:45.000Z"
       },
       {
         "name": "Ant Evolution Premium",
