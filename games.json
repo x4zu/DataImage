@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T15:24:25.039Z",
+  "updatedAt": "2026-11-30T03:47:38.413Z",
   "games": [
     {
       "id": "release-anime-crusaders-x",
@@ -91,7 +91,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "cobra-feral-animal-survival.webp",
-      "sha": "ba3ff474f7020868895e89cc71be60d5aef1cff0",
+      "sha": "56b2999ca16a37509200b80ef498e69259cb91b5",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
@@ -203,7 +203,7 @@
       "version": "0.0.2.2",
       "pricing": "Free & Premium",
       "file": "rod-and-reef.webp",
-      "sha": "018ddb9cf3885e984812b980606794c24a397220",
+      "sha": "dd9920f62b88f3a904714bb7ef3036618f747f86",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
