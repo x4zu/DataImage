@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T06:38:06.409Z",
+  "updatedAt": "2026-12-09T20:08:08.243Z",
   "games": [
     {
       "id": "release-anime-crusaders-x",
@@ -184,7 +184,7 @@
       "placeId": 76558904092080,
       "universeId": 7671049560,
       "creatorId": 35489258,
-      "version": "0.0.2.1",
+      "version": "0.0.2.3",
       "pricing": "Premium",
       "file": "the-forge-x.webp",
       "sha": "3c80b785ee65d79b2efca8f89ed3e86a77d851db",
@@ -192,7 +192,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-12-09T06:35:32.000Z"
+      "updated": "2026-12-09T20:07:31.000Z"
     },
     {
       "id": "rod-and-reef",
@@ -692,7 +692,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-09T06:38:06.409Z",
+    "syncedAt": "2026-12-09T20:08:08.243Z",
     "scripts": [
       {
         "name": "Heavyweight Fishing Premium",
@@ -738,9 +738,9 @@
       },
       {
         "name": "The Forge",
-        "version": "0.0.2.1",
+        "version": "0.0.2.3",
         "project": "NKOPI",
-        "updated": "2026-12-09T06:35:32.000Z"
+        "updated": "2026-12-09T20:07:31.000Z"
       },
       {
         "name": "Fisch Premium",
