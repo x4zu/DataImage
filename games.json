@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T03:43:22.959Z",
+  "updatedAt": "2026-12-12T03:47:04.024Z",
   "games": [
     {
       "id": "release-anime-crusaders-x",
@@ -16,7 +16,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "671c685f09f11ecba70277f7a7c08c90",
-      "updated": "2026-11-26T13:55:07.000Z"
+      "updated": "2026-11-26T13:55:07.000Z",
+      "hidden": false
     },
     {
       "id": "highway-racing",
@@ -32,7 +33,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "bf66b782f8344b19cf9f98a84ebb69bd",
-      "updated": "2026-11-21T03:35:47.000Z"
+      "updated": "2026-11-21T03:35:47.000Z",
+      "hidden": false
     },
     {
       "id": "vox-seas",
@@ -48,7 +50,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "06419f5312767162fcff2b380d5a8abf",
-      "updated": "2026-11-21T07:17:44.000Z"
+      "updated": "2026-11-21T07:17:44.000Z",
+      "hidden": false
     },
     {
       "id": "realistic-hunting",
@@ -64,7 +67,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "7637aed5ba2d679382e4a900d22cfbc3",
-      "updated": "2026-11-21T03:34:24.000Z"
+      "updated": "2026-11-21T03:34:24.000Z",
+      "hidden": false
     },
     {
       "id": "driving-empire-limited-drift",
@@ -80,7 +84,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "cf97c0cfbae7f452dda0f1dbdffef240",
-      "updated": "2026-11-16T18:17:48.000Z"
+      "updated": "2026-11-16T18:17:48.000Z",
+      "hidden": false
     },
     {
       "id": "cobra-feral-animal-survival",
@@ -96,7 +101,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "88bce1e6825bea6261186ef6bfb0ba8b",
-      "updated": "2026-11-16T18:03:50.000Z"
+      "updated": "2026-11-16T18:03:50.000Z",
+      "hidden": false
     },
     {
       "id": "volley-bomb",
@@ -112,7 +118,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "d9a1f63beedcf855c0c83dd20e027b57",
-      "updated": "2026-11-16T17:58:51.000Z"
+      "updated": "2026-11-16T17:58:51.000Z",
+      "hidden": false
     },
     {
       "id": "abilities-crazy-8-ball",
@@ -128,7 +135,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "c1b01204aa5c6cd260714df72a20c0d7",
-      "updated": "2026-11-16T17:03:24.000Z"
+      "updated": "2026-11-16T17:03:24.000Z",
+      "hidden": false
     },
     {
       "id": "spirit-beasts-cultivation-unbound",
@@ -144,7 +152,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "97d0bf424a4f16c19fd6a9586a28ab5e",
-      "updated": "2026-11-22T06:36:39.000Z"
+      "updated": "2026-11-22T06:36:39.000Z",
+      "hidden": false
     },
     {
       "id": "ant-evolution",
@@ -160,7 +169,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "b5b5e5b06f1704b22a7bb4122beff8fb",
-      "updated": "2026-11-16T16:20:22.000Z"
+      "updated": "2026-11-16T16:20:22.000Z",
+      "hidden": false
     },
     {
       "id": "fisch-companion-hats",
@@ -176,7 +186,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-11-29T02:10:04.000Z"
+      "updated": "2026-11-29T02:10:04.000Z",
+      "hidden": true
     },
     {
       "id": "the-forge-x",
@@ -192,7 +203,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-12-09T20:07:31.000Z"
+      "updated": "2026-12-09T20:07:31.000Z",
+      "hidden": false
     },
     {
       "id": "rod-and-reef",
@@ -208,7 +220,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "c8322cb4b95788399d338c216810d297",
-      "updated": "2026-11-15T10:59:34.000Z"
+      "updated": "2026-11-15T10:59:34.000Z",
+      "hidden": false
     },
     {
       "id": "growblox",
@@ -224,7 +237,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "f02f1c863af9f81b9362e83c56b9c033",
-      "updated": "2026-11-11T00:55:13.000Z"
+      "updated": "2026-11-11T00:55:13.000Z",
+      "hidden": false
     },
     {
       "id": "dontsplash",
@@ -240,7 +254,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "7e73c101b1e6f4fa0498c180ddd20ed7",
-      "updated": "2026-10-31T04:40:25.000Z"
+      "updated": "2026-10-31T04:40:25.000Z",
+      "hidden": false
     },
     {
       "id": "whatif",
@@ -256,7 +271,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "f9782e0292715d5dd69ff2033807db3e",
-      "updated": "2026-10-31T04:39:50.000Z"
+      "updated": "2026-10-31T04:39:50.000Z",
+      "hidden": false
     },
     {
       "id": "dig",
@@ -272,7 +288,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "1382ef1ecdc144c3d313b10e26a3cca2",
-      "updated": "2026-11-01T02:43:07.000Z"
+      "updated": "2026-11-01T02:43:07.000Z",
+      "hidden": false
     },
     {
       "id": "heavyweight",
@@ -288,7 +305,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "a39adf096e711fd7ff911dd55d148e2b",
-      "updated": "2026-10-31T01:33:33.000Z"
+      "updated": "2026-10-31T01:33:33.000Z",
+      "hidden": false
     },
     {
       "id": "foresters",
@@ -304,7 +322,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "8c7f8b8788cc08a6d92e276fd91effdf",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "animezero",
@@ -320,7 +339,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "229dc666a70ef4159f810a0d3a320c0f",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "rideapet",
@@ -336,7 +356,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "03bf03365f645a1a8ce5dced3e29892b",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "stealanegg",
@@ -352,7 +373,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "3b5fe5057f00dca9a4e87109a0a04c51",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "oneshot",
@@ -368,7 +390,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "5d29ec41fcbbcea98bb0dd816d1b5cd4",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "magicloot",
@@ -384,7 +407,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "e08c88a3b1ab9ed314a7452998a1f32a",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "crazyodyssey",
@@ -400,7 +424,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "1d563f0867b1fe5879db9f91c15729dd",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "animedungeons",
@@ -416,7 +441,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "e5142a228634b4feb8f8fef466f1bd2e",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "evomon",
@@ -432,7 +458,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "5ad08d2eae0ec34f478a8a54842c716c",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "gag2",
@@ -448,7 +475,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "52a4c39d9ab2ef7b57c22169efb8c941",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "ironsoul",
@@ -464,7 +492,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "132d729e121694dfdda7cf75189ee3e1",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "vd",
@@ -480,7 +509,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "3cda535f5745369b02ade72b5b7eeec5",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "overkill",
@@ -496,7 +526,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "fishu",
@@ -512,7 +543,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "320b107653aa882b760c0d7d3803431d",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "wizard",
@@ -528,7 +560,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "d3a165cccad5e35ad4351f127f531197",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "shells",
@@ -544,7 +577,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "077adcda0daeca0153f37098a586cb51",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "stav",
@@ -560,7 +594,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "31d786a97b1a123fd39f4e7a11fdf546",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "bees",
@@ -576,7 +611,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "ef5c4f9dd2ac637e92e46a9a9f7904b7",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "sailorpiece",
@@ -592,7 +628,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "3ffb6ffd4d3a34de745876cf07db0cd1",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "noFilter",
@@ -608,7 +645,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "8054403591652dbba82017c92d2e6e63",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "fishit",
@@ -624,7 +662,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "8ce2a43d6f67626c2d5fddb530b0057e",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "gh",
@@ -640,7 +679,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "abys",
@@ -656,7 +696,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "selllemons",
@@ -672,7 +713,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "dd713a4621991c0a886f86e185f5ce51",
-      "updated": null
+      "updated": null,
+      "hidden": false
     },
     {
       "id": "dqr",
@@ -688,7 +730,8 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "9a29347fed42468e63842937bdd4ea60",
-      "updated": null
+      "updated": null,
+      "hidden": false
     }
   ],
   "luarmor": {
