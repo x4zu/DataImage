@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T03:47:38.929Z",
+  "updatedAt": "2026-12-16T03:47:39.215Z",
   "games": [
     {
       "id": "release-anime-crusaders-x",
@@ -215,7 +215,7 @@
       "version": "0.0.2.2",
       "pricing": "Free & Premium",
       "file": "rod-and-reef.webp",
-      "sha": "ff88acb01f6b64e4992d902e9c3d32d06d41cf89",
+      "sha": "54b2cc03e2c9ebd53e26440c2c5e9efbc2b73edf",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
