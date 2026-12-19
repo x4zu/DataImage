@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:18:50.976Z",
+  "updatedAt": "2026-12-19T14:39:53.190Z",
   "games": [
+    {
+      "id": "event-rojek-simulator",
+      "name": "[❄️ EVENT] Rojek Simulator 🛵",
+      "placeId": 132183479688792,
+      "universeId": 10773797495,
+      "creatorId": 64775210,
+      "version": "1.0.0",
+      "pricing": "Premium",
+      "file": "event-rojek-simulator.webp",
+      "sha": "61f463249fa464d5d45d9f4a51c55884d822651d",
+      "managed": true,
+      "versionMode": "auto",
+      "luarmorScript": null,
+      "freeScriptId": null,
+      "updated": null,
+      "hidden": false
+    },
     {
       "id": "release-anime-crusaders-x",
       "name": "[RELEASE] Anime Crusaders X",
