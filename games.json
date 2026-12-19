@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:26:17.858Z",
+  "updatedAt": "2026-12-19T15:38:18.680Z",
   "games": [
     {
       "id": "tukang-parkir-simulator",
@@ -8,7 +8,7 @@
       "placeId": 106431382581460,
       "universeId": 10778275078,
       "creatorId": 55095392,
-      "version": "1.0.0",
+      "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "tukang-parkir-simulator.webp",
       "sha": "41f1295c7c8a942d170eb3007b0cb609f8cc4f0f",
@@ -16,7 +16,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "ddd646e34f2b94d54a4d6f22bb2550dd",
-      "updated": null,
+      "updated": "2026-12-19T15:15:55.000Z",
       "hidden": false
     },
     {
@@ -25,7 +25,7 @@
       "placeId": 132183479688792,
       "universeId": 10773797495,
       "creatorId": 64775210,
-      "version": "1.0.0",
+      "version": "0.0.0.1",
       "pricing": "Premium",
       "file": "event-rojek-simulator.webp",
       "sha": "61f463249fa464d5d45d9f4a51c55884d822651d",
@@ -33,7 +33,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": null,
+      "updated": "2026-12-19T14:36:06.000Z",
       "hidden": false
     },
     {
@@ -339,7 +339,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-10-31T01:33:33.000Z",
+      "updated": "2026-10-31T01:34:21.000Z",
       "hidden": false
     },
     {
@@ -769,20 +769,8 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-13T03:08:11.551Z",
+    "syncedAt": "2026-12-19T15:38:18.680Z",
     "scripts": [
-      {
-        "name": "Heavyweight Fishing Premium",
-        "version": "0.0.0.0",
-        "project": "NKOPI",
-        "updated": "2026-10-31T01:33:33.000Z"
-      },
-      {
-        "name": "Dont Splash",
-        "version": "0.0.0.0",
-        "project": "NKOPI",
-        "updated": "2026-10-31T02:15:49.000Z"
-      },
       {
         "name": "What If Disasters Premium",
         "version": "0.0.0.0",
@@ -886,6 +874,18 @@
         "updated": "2026-11-26T13:55:07.000Z"
       },
       {
+        "name": "Rojek Simulator Premium",
+        "version": "0.0.0.1",
+        "project": "NKOPI",
+        "updated": "2026-12-19T14:36:06.000Z"
+      },
+      {
+        "name": "Tukang Parkir Simulator Premium",
+        "version": "0.0.0.0",
+        "project": "NKOPI",
+        "updated": "2026-12-19T15:15:55.000Z"
+      },
+      {
         "name": "Heavyweight Fishing Freemium",
         "version": "0.0.0.0",
         "project": "Free Nemesis",
@@ -980,6 +980,12 @@
         "version": "0.0.0.1",
         "project": "Free Nemesis",
         "updated": "2026-11-26T13:54:23.000Z"
+      },
+      {
+        "name": "Tukang Parkir Simulator Freemium",
+        "version": "0.0.0.1",
+        "project": "Free Nemesis",
+        "updated": "2026-12-19T15:15:19.000Z"
       }
     ],
     "staleFree": [
@@ -1007,6 +1013,16 @@
       "dqr"
     ],
     "matches": {
+      "tukang-parkir-simulator": {
+        "name": "Tukang Parkir Simulator Premium",
+        "project": "NKOPI",
+        "by": "premium-id"
+      },
+      "event-rojek-simulator": {
+        "name": "Rojek Simulator Premium",
+        "project": "NKOPI",
+        "by": "premium-id"
+      },
       "release-anime-crusaders-x": {
         "name": "Anime Crusader X Premium",
         "project": "NKOPI",
@@ -1080,7 +1096,7 @@
       "dontsplash": {
         "name": "Dont Splash Premium",
         "project": "NKOPI",
-        "by": "premium-id"
+        "by": "name"
       },
       "whatif": {
         "name": "What If Disasters Premium",
@@ -1093,9 +1109,9 @@
         "by": "premium-id"
       },
       "heavyweight": {
-        "name": "Heavyweight Fishing Premium",
-        "project": "NKOPI",
-        "by": "premium-id"
+        "name": "Heavyweight Fishing Freemium",
+        "project": "Free Nemesis",
+        "by": "name"
       }
     }
   }
