@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T14:39:53.190Z",
+  "updatedAt": "2026-12-19T15:16:19.430Z",
   "games": [
+    {
+      "id": "tukang-parkir-simulator",
+      "name": "Tukang Parkir Simulator",
+      "placeId": 106431382581460,
+      "universeId": 10778275078,
+      "creatorId": 55095392,
+      "version": "1.0.0",
+      "pricing": "Premium",
+      "file": "tukang-parkir-simulator.webp",
+      "sha": "41f1295c7c8a942d170eb3007b0cb609f8cc4f0f",
+      "managed": true,
+      "versionMode": "auto",
+      "luarmorScript": null,
+      "freeScriptId": "ddd646e34f2b94d54a4d6f22bb2550dd",
+      "updated": null,
+      "hidden": false
+    },
     {
       "id": "event-rojek-simulator",
       "name": "[❄️ EVENT] Rojek Simulator 🛵",
