@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:16:19.430Z",
+  "updatedAt": "2026-12-19T15:26:17.858Z",
   "games": [
     {
       "id": "tukang-parkir-simulator",
@@ -9,7 +9,7 @@
       "universeId": 10778275078,
       "creatorId": 55095392,
       "version": "1.0.0",
-      "pricing": "Premium",
+      "pricing": "Free & Premium",
       "file": "tukang-parkir-simulator.webp",
       "sha": "41f1295c7c8a942d170eb3007b0cb609f8cc4f0f",
       "managed": true,
