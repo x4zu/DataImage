@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T15:38:18.680Z",
+  "updatedAt": "2026-12-20T03:47:39.206Z",
   "games": [
     {
       "id": "tukang-parkir-simulator",
@@ -62,7 +62,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "highway-racing.webp",
-      "sha": "a8decfed21f9fa822f8538d4e8ea3ed46e102b6b",
+      "sha": "141674b48e736f8fa08687a0ad2430347cb42eb2",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
@@ -164,7 +164,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "abilities-crazy-8-ball.webp",
-      "sha": "655f2f12f9807a37fafeb0f7dcfc04cbe7286962",
+      "sha": "628cffaecc3cf72326bca0fe04fbbea4ef0a78f4",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
@@ -232,7 +232,7 @@
       "version": "0.0.2.3",
       "pricing": "Premium",
       "file": "the-forge-x.webp",
-      "sha": "3c80b785ee65d79b2efca8f89ed3e86a77d851db",
+      "sha": "2fad349d0dc80142853cbde3a25d8145f770f1b7",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
