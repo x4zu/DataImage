@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T03:47:39.206Z",
+  "updatedAt": "2026-12-21T03:47:39.025Z",
   "games": [
     {
       "id": "tukang-parkir-simulator",
@@ -113,7 +113,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "driving-empire-limited-drift.webp",
-      "sha": "285728f3248a2c988671042814f9b2ea7b738d95",
+      "sha": "281867226ca1406ed2d0a5b26613e0fc831fcb3a",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
@@ -249,7 +249,7 @@
       "version": "0.0.2.2",
       "pricing": "Free & Premium",
       "file": "rod-and-reef.webp",
-      "sha": "54b2cc03e2c9ebd53e26440c2c5e9efbc2b73edf",
+      "sha": "a7b04ab1a4a82ea492701216a5c980ba43257234",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
