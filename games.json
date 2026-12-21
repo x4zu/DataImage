@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T12:48:20.879Z",
+  "updatedAt": "2026-12-21T12:53:19.034Z",
   "games": [
     {
       "id": "chop-a-tree-and-grow-an-egg",
@@ -8,7 +8,7 @@
       "placeId": 86473586185495,
       "universeId": 10774649708,
       "creatorId": 53272871,
-      "version": "0.0.0.0",
+      "version": "0.0.0.1",
       "pricing": "Free & Premium",
       "file": "chop-a-tree-and-grow-an-egg.webp",
       "sha": "bb8cef9c839c2686d6e13650d03992decee971cd",
@@ -16,7 +16,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "d7e5593bfbc179b915eec2565adf795c",
-      "updated": "2026-12-21T12:21:15.000Z",
+      "updated": "2026-12-21T12:49:03.000Z",
       "hidden": false
     },
     {
@@ -786,7 +786,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-21T12:48:20.879Z",
+    "syncedAt": "2026-12-21T12:53:19.034Z",
     "scripts": [
       {
         "name": "What If Disasters Premium",
@@ -904,9 +904,9 @@
       },
       {
         "name": "Chop A Tree Premium",
-        "version": "0.0.0.0",
+        "version": "0.0.0.1",
         "project": "NKOPI",
-        "updated": "2026-12-21T12:21:15.000Z"
+        "updated": "2026-12-21T12:49:03.000Z"
       },
       {
         "name": "Heavyweight Fishing Freemium",
