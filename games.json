@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T12:22:29.831Z",
+  "updatedAt": "2026-12-21T12:23:19.537Z",
   "games": [
     {
       "id": "chop-a-tree-and-grow-an-egg",
@@ -8,7 +8,7 @@
       "placeId": 86473586185495,
       "universeId": 10774649708,
       "creatorId": 53272871,
-      "version": "1.0.0",
+      "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "chop-a-tree-and-grow-an-egg.webp",
       "sha": "bb8cef9c839c2686d6e13650d03992decee971cd",
@@ -16,7 +16,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "d7e5593bfbc179b915eec2565adf795c",
-      "updated": null,
+      "updated": "2026-12-21T12:21:15.000Z",
       "hidden": false
     },
     {
@@ -786,7 +786,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-19T15:38:18.680Z",
+    "syncedAt": "2026-12-21T12:23:19.537Z",
     "scripts": [
       {
         "name": "What If Disasters Premium",
@@ -903,6 +903,12 @@
         "updated": "2026-12-19T15:15:55.000Z"
       },
       {
+        "name": "Chop A Tree Premium",
+        "version": "0.0.0.0",
+        "project": "NKOPI",
+        "updated": "2026-12-21T12:21:15.000Z"
+      },
+      {
         "name": "Heavyweight Fishing Freemium",
         "version": "0.0.0.0",
         "project": "Free Nemesis",
@@ -1003,6 +1009,12 @@
         "version": "0.0.0.1",
         "project": "Free Nemesis",
         "updated": "2026-12-19T15:15:19.000Z"
+      },
+      {
+        "name": "Chop A Tree Freemium",
+        "version": "0.0.0.0",
+        "project": "Free Nemesis",
+        "updated": "2026-12-21T12:21:46.000Z"
       }
     ],
     "staleFree": [
@@ -1030,6 +1042,11 @@
       "dqr"
     ],
     "matches": {
+      "chop-a-tree-and-grow-an-egg": {
+        "name": "Chop A Tree Premium",
+        "project": "NKOPI",
+        "by": "premium-id"
+      },
       "tukang-parkir-simulator": {
         "name": "Tukang Parkir Simulator Premium",
         "project": "NKOPI",
