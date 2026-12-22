@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:07:14.892Z",
+  "updatedAt": "2026-12-22T01:08:19.523Z",
   "games": [
     {
       "id": "blox-fruits",
@@ -8,7 +8,7 @@
       "placeId": 2753915549,
       "universeId": 994732206,
       "creatorId": 4372130,
-      "version": "1.0.0",
+      "version": "0.0.0.0",
       "pricing": "Premium",
       "file": "blox-fruits.webp",
       "sha": "0281ce248ab30adf5cb812b66c69db513734c266",
@@ -16,7 +16,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": null,
+      "updated": "2026-12-22T01:06:44.000Z",
       "hidden": false
     },
     {
@@ -803,7 +803,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-22T00:23:20.306Z",
+    "syncedAt": "2026-12-22T01:08:19.523Z",
     "scripts": [
       {
         "name": "What If Disasters Premium",
@@ -924,6 +924,12 @@
         "version": "0.0.0.3",
         "project": "NKOPI",
         "updated": "2026-12-22T00:18:28.000Z"
+      },
+      {
+        "name": "BloxFruit Premium",
+        "version": "0.0.0.0",
+        "project": "NKOPI",
+        "updated": "2026-12-22T01:06:44.000Z"
       },
       {
         "name": "Heavyweight Fishing Freemium",
@@ -1059,6 +1065,11 @@
       "dqr"
     ],
     "matches": {
+      "blox-fruits": {
+        "name": "BloxFruit Premium",
+        "project": "NKOPI",
+        "by": "premium-id"
+      },
       "chop-a-tree-and-grow-an-egg": {
         "name": "Chop A Tree Premium",
         "project": "NKOPI",
