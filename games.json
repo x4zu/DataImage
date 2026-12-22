@@ -1,7 +1,24 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:23:20.306Z",
+  "updatedAt": "2026-12-22T01:07:14.892Z",
   "games": [
+    {
+      "id": "blox-fruits",
+      "name": "Blox Fruits",
+      "placeId": 2753915549,
+      "universeId": 994732206,
+      "creatorId": 4372130,
+      "version": "1.0.0",
+      "pricing": "Premium",
+      "file": "blox-fruits.webp",
+      "sha": "0281ce248ab30adf5cb812b66c69db513734c266",
+      "managed": true,
+      "versionMode": "auto",
+      "luarmorScript": null,
+      "freeScriptId": null,
+      "updated": null,
+      "hidden": false
+    },
     {
       "id": "chop-a-tree-and-grow-an-egg",
       "name": "Chop a Tree and Grow an Egg [🎄]",
