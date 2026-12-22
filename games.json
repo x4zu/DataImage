@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T01:08:19.523Z",
+  "updatedAt": "2026-12-22T02:23:20.510Z",
   "games": [
     {
       "id": "blox-fruits",
@@ -8,7 +8,7 @@
       "placeId": 2753915549,
       "universeId": 994732206,
       "creatorId": 4372130,
-      "version": "0.0.0.0",
+      "version": "0.0.0.1",
       "pricing": "Premium",
       "file": "blox-fruits.webp",
       "sha": "0281ce248ab30adf5cb812b66c69db513734c266",
@@ -16,7 +16,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-12-22T01:06:44.000Z",
+      "updated": "2026-12-22T02:18:32.000Z",
       "hidden": false
     },
     {
@@ -803,7 +803,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-22T01:08:19.523Z",
+    "syncedAt": "2026-12-22T02:23:20.510Z",
     "scripts": [
       {
         "name": "What If Disasters Premium",
@@ -927,9 +927,9 @@
       },
       {
         "name": "BloxFruit Premium",
-        "version": "0.0.0.0",
+        "version": "0.0.0.1",
         "project": "NKOPI",
-        "updated": "2026-12-22T01:06:44.000Z"
+        "updated": "2026-12-22T02:18:32.000Z"
       },
       {
         "name": "Heavyweight Fishing Freemium",
