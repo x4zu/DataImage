@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T02:23:20.510Z",
+  "updatedAt": "2026-12-23T03:47:38.964Z",
   "games": [
     {
       "id": "blox-fruits",
@@ -45,7 +45,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "tukang-parkir-simulator.webp",
-      "sha": "41f1295c7c8a942d170eb3007b0cb609f8cc4f0f",
+      "sha": "5f65f42cbc7627aaaa9b995afbc56e779a363587",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
