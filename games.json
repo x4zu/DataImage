@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T03:47:38.964Z",
+  "updatedAt": "2026-12-24T03:47:39.081Z",
   "games": [
     {
       "id": "blox-fruits",
@@ -147,7 +147,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "driving-empire-limited-drift.webp",
-      "sha": "281867226ca1406ed2d0a5b26613e0fc831fcb3a",
+      "sha": "30a9f117ecf1efb61217c62fb08df19586c087c0",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
