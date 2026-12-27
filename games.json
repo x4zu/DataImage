@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T03:47:38.846Z",
+  "updatedAt": "2026-12-27T03:47:38.533Z",
   "games": [
     {
       "id": "blox-fruits",
@@ -164,7 +164,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "cobra-feral-animal-survival.webp",
-      "sha": "1f4b408d0470726c848f62709dc3352fa1866286",
+      "sha": "56b2999ca16a37509200b80ef498e69259cb91b5",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
