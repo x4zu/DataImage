@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T03:47:38.533Z",
+  "updatedAt": "2026-12-30T04:58:32.242Z",
   "games": [
     {
       "id": "blox-fruits",
@@ -59,7 +59,7 @@
       "placeId": 132183479688792,
       "universeId": 10773797495,
       "creatorId": 64775210,
-      "version": "0.0.0.1",
+      "version": "0.0.0.2",
       "pricing": "Premium",
       "file": "event-rojek-simulator.webp",
       "sha": "61f463249fa464d5d45d9f4a51c55884d822651d",
@@ -67,7 +67,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": null,
-      "updated": "2026-12-19T14:36:06.000Z",
+      "updated": "2026-12-30T04:54:54.000Z",
       "hidden": false
     },
     {
@@ -803,7 +803,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-22T02:23:20.510Z",
+    "syncedAt": "2026-12-30T04:58:32.242Z",
     "scripts": [
       {
         "name": "What If Disasters Premium",
@@ -909,9 +909,9 @@
       },
       {
         "name": "Rojek Simulator Premium",
-        "version": "0.0.0.1",
+        "version": "0.0.0.2",
         "project": "NKOPI",
-        "updated": "2026-12-19T14:36:06.000Z"
+        "updated": "2026-12-30T04:54:54.000Z"
       },
       {
         "name": "Tukang Parkir Simulator Premium",
