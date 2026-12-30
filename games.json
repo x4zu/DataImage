@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:18:22.939Z",
+  "updatedAt": "2026-12-30T05:18:31.469Z",
   "games": [
     {
       "id": "new-juragan-kost-simulator",
@@ -8,7 +8,7 @@
       "placeId": 80903798759215,
       "universeId": 10780756298,
       "creatorId": 2862716383,
-      "version": "1.0.0",
+      "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "new-juragan-kost-simulator.webp",
       "sha": "04d87447ed7f3461dd1ecace536d20adec7d26be",
@@ -16,7 +16,7 @@
       "versionMode": "auto",
       "luarmorScript": null,
       "freeScriptId": "944142def8c195c8fba36920c8e819f3",
-      "updated": null,
+      "updated": "2026-12-30T05:17:28.000Z",
       "hidden": false
     },
     {
@@ -820,7 +820,7 @@
     }
   ],
   "luarmor": {
-    "syncedAt": "2026-12-30T04:58:32.242Z",
+    "syncedAt": "2026-12-30T05:18:31.469Z",
     "scripts": [
       {
         "name": "What If Disasters Premium",
@@ -949,6 +949,12 @@
         "updated": "2026-12-22T02:18:32.000Z"
       },
       {
+        "name": "Juragan Kost Simulator Premium",
+        "version": "0.0.0.0",
+        "project": "NKOPI",
+        "updated": "2026-12-30T05:17:28.000Z"
+      },
+      {
         "name": "Heavyweight Fishing Freemium",
         "version": "0.0.0.0",
         "project": "Free Nemesis",
@@ -1055,6 +1061,12 @@
         "version": "0.0.0.3",
         "project": "Free Nemesis",
         "updated": "2026-12-22T00:18:59.000Z"
+      },
+      {
+        "name": "Juragan Kost Simulator Freemium",
+        "version": "0.0.0.0",
+        "project": "Free Nemesis",
+        "updated": "2026-12-30T05:17:59.000Z"
       }
     ],
     "staleFree": [
@@ -1082,6 +1094,11 @@
       "dqr"
     ],
     "matches": {
+      "new-juragan-kost-simulator": {
+        "name": "Juragan Kost Simulator Premium",
+        "project": "NKOPI",
+        "by": "premium-id"
+      },
       "blox-fruits": {
         "name": "BloxFruit Premium",
         "project": "NKOPI",
