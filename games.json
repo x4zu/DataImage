@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T05:18:31.469Z",
+  "updatedAt": "2027-01-02T03:47:39.064Z",
   "games": [
     {
       "id": "new-juragan-kost-simulator",
@@ -181,7 +181,7 @@
       "version": "0.0.0.0",
       "pricing": "Free & Premium",
       "file": "cobra-feral-animal-survival.webp",
-      "sha": "56b2999ca16a37509200b80ef498e69259cb91b5",
+      "sha": "1f4b408d0470726c848f62709dc3352fa1866286",
       "managed": true,
       "versionMode": "auto",
       "luarmorScript": null,
